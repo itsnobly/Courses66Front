@@ -1,0 +1,65 @@
+.error {
+  font-size: 12px;
+  color: #ef4444;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  width: 200px;
+  border-radius: 20px;
+  height: auto;
+  padding: 30px;
+  align-items: center;
+  margin: 0 auto;
+  gap: 20px;
+  margin-top: 120px;
+}
+
+.email__form {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+
+.pass__form {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+
+.conifirmPass__form {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+
+.name__input {
+  font-size: 12px;
+}
+
+.input__form {
+  width: 200px;
+  height: 30px;
+  border-radius: 5px;
+  font-size: 12px;
+  padding-left: 5px;
+  font-size: 16px;
+  border: none;
+}
+
+.submit__btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 40px;
+  width: 80px;
+  margin-top: 4px;
+  border: none;
+  border-radius: 8px;
+  background: #16756d;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
